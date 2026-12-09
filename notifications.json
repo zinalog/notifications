@@ -14,17 +14,17 @@
       "url": "https://github.com/zinalog/zinalog/releases/tag/v0.3.2"
     },
     {
-      "id": "release-0.3.4",
+      "id": "release-0.3.5",
       "type": "release",
-      "title": "zinalog 0.3.4 is available",
-      "message": "Zinalog v0.3.4 improves real-time log streaming reliability, and introduces a cleaner, more compact Logs toolbar. Upgrade with: docker pull ghcr.io/zinalog/zinalog:latest",
+      "title": "zinalog 0.3.5 is available",
+      "message": "Zinalog v0.3.5 includes important dependency security updates and automated deployment improvements. We recommend upgrading to the latest version. Upgrade with: docker pull ghcr.io/zinalog/zinalog:latest",
       "publishedAt": "2026-11-26T00:00:00Z",
       "expiresAt": null,
       "minVersion": null,
       "maxVersion": null,
       "dismissible": true,
-      "url": "https://github.com/zinalog/zinalog/releases/tag/v0.3.4",
-      "releaseVersion": "0.3.4"
+      "url": "https://github.com/zinalog/zinalog/releases/tag/v0.3.5",
+      "releaseVersion": "0.3.5"
     },
     {
       "id": "zinalog/node-0.1.6",
